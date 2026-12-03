@@ -141,3 +141,9 @@
 ### Seperate Text Number
 	- For separating Text and Number from Mixed mode 
 	 use Data> Text to column.
+
+### Serial Number Input	
+	- Best way to write / input serial number is 
+		use =SEQUENCE(), Write digit in bracket as many you need 10 or 50.
+		It has extra opportunity that if we delete row it will automatically 
+		set the row nmumber with serial. 
