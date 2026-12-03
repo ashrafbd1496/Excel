@@ -147,3 +147,9 @@
 		use =SEQUENCE(), Write digit in bracket as many you need 10 or 50.
 		It has extra opportunity that if we delete row it will automatically 
 		set the row nmumber with serial. 
+		
+### Extract G/ML from Material name
+	-Add a New Column for G/ML then add below formula- 
+		=TRIM(RIGHT(SUBSTITUTE(TRIM(C2), " ", REPT(" ", 100)), 100))
+	-Change the C2 into A2 or into that Material Description Cell. 
+		
