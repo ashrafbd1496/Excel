@@ -13,4 +13,6 @@
     Win + Alt + R       	Recording শুরু/বন্ধ
     Win + Alt + M       	Microphone চালু/বন্ধ
     Win + Alt + G	        শেষ ৩০ সেকেন্ড রেকর্ড (যদি চালু থাকে)
-   
+  
+### Tips and Tricks
+	-To copy file path : Shift+ Right Click on the file then Copy as path
