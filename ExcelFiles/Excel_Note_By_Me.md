@@ -152,4 +152,16 @@
 	-Add a New Column for G/ML then add below formula- 
 		=TRIM(RIGHT(SUBSTITUTE(TRIM(C2), " ", REPT(" ", 100)), 100))
 	-Change the C2 into A2 or into that Material Description Cell. 
-		
+	
+### Add Page or Column header in every page
+	- Page Setup> Print titles> Sheet > Rows to repeat at top> Select the rows 
+		want to print in every page> Ok
+
+### Print document in one page 
+	- page Setup> Scale > Decrease / Increase
+	
+### Print Specific Area
+	- To Print selected or specific area 
+	- Select Print area > Page Setup > Print Area > Set Print Area> Print. 
+	_ To clear > Page Setup>Print Area> Clear print area. 
+	
