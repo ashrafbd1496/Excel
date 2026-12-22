@@ -189,4 +189,7 @@
 	- Right Click on number> Value Field Setting > Number format> Custom>
 	 >in Type field enter -#,, "M" > ok 
 	
-### 
+### Download Demo Excel Data
+	- Download Demo excel data to practice from Kaggle , Have different types of data.  https://www.kaggle.com/datasets/rohitsahoo/sales-forecasting?resource=download
+	
+	
