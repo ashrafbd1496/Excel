@@ -163,5 +163,30 @@
 ### Print Specific Area
 	- To Print selected or specific area 
 	- Select Print area > Page Setup > Print Area > Set Print Area> Print. 
-	_ To clear > Page Setup>Print Area> Clear print area. 
+	- To clear > Page Setup>Print Area> Clear print area. 
 	
+### Convert text into number
+	- Choose a blank cell> put 1 > copy> Select that column want to convert>
+		Paste Special> Select multiply> Ok. (Delete that 1)
+
+### Remove non printable character from text
+
+	- CLEAN অদৃশ্য কন্ট্রোল ক্যারেক্টার সরায়।
+	- TRIM শুরু, শেষ এবং শব্দের মাঝের বাড়তি সাধারণ স্পেস ঠিক করে।
+	- use =TRIM(CLEAN(proper(A2))) to remove extra space and invisible character. 
+	
+### Correct Spelling 
+	- Review > Spelling> Yes> OK
+
+### Convert number to right format inside pivot table 
+	- Right Click on number> Value Field Setting > Number format> 
+	Accounting> Decimal Places - 0> Ok
+	
+### Remove Grand Total from Pivot 
+	- Design> Grand Total> Off for rows and Columns> OK
+
+### Show sum value in Million
+	- Right Click on number> Value Field Setting > Number format> Custom>
+	 >in Type field enter -#,, "M" > ok 
+	
+### 
